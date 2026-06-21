@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio Saya</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f5f7fa;
+    color:#333;
+}
+
+header{
+    background:linear-gradient(135deg,#4f46e5,#7c3aed);
+    color:white;
+    text-align:center;
+    padding:70px 20px;
+}
+
+.profile-img{
+    width:180px;
+    height:180px;
+    border-radius:50%;
+    object-fit:cover;
+    border:5px solid white;
+    box-shadow:0 5px 20px rgba(0,0,0,0.3);
+}
+
+header h1{
+    margin-top:20px;
+    font-size:42px;
+}
+
+header p{
+    margin-top:10px;
+    font-size:18px;
+}
+
+.container{
+    width:90%;
+    max-width:1000px;
+    margin:auto;
+}
+
+section{
+    padding:60px 20px;
+}
+
+h2{
+    text-align:center;
+    margin-bottom:30px;
+    color:#4f46e5;
+    font-size:32px;
+}
+
+.about p{
+    text-align:center;
+    max-width:700px;
+    margin:auto;
+    line-height:1.8;
+    font-size:18px;
+}
+
+.skills{
+    background:white;
+}
+
+.skill-list{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:15px;
+}
+
+.skill{
+    background:#4f46e5;
+    color:white;
+    padding:12px 25px;
+    border-radius:30px;
+    transition:0.3s;
+}
+
+.skill:hover{
+    transform:translateY(-5px);
+}
+
+.projects{
+    background:#f9fafb;
+}
+
+.project-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.project-card{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.project-card:hover{
+    transform:translateY(-8px);
+}
+
+.project-card h3{
+    margin-bottom:10px;
+    color:#4f46e5;
+}
+
+.contact{
+    text-align:center;
+    background:white;
+}
+
+.contact p{
+    margin:10px 0;
+    font-size:18px;
+}
+
+footer{
+    background:#111827;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+@media(max-width:768px){
+    header h1{
+        font-size:32px;
+    }
+
+    .profile-img{
+        width:150px;
+        height:150px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <img src="foto.jpeg" alt="Foto Profil" class="profile-img">
+    <h1>Muhammad Akbar</h1>
+    <p>Pelajar SMK | Web Developer | Content Creator</p>
+</header>
+
+<section class="about">
+    <div class="container">
+        <h2>Tentang Saya</h2>
+        <p>
+            Halo! Saya Muhammad Akbar,saya adalah seorang pelajar SMKN 1 CIANJUR yang memiliki minat dalam
+            bidang teknologi, desain grafis, dan pengembangan website.
+            Saya senang belajar hal baru, membuat proyek kreatif, serta
+            mengembangkan kemampuan di dunia digital.
+        </p>
+    </div>
+</section>
+
+<section class="skills">
+    <div class="container">
+        <h2>Keahlian</h2>
+
+        <div class="skill-list">
+            <div class="skill">HTML</div>
+            <div class="skill">CSS</div>
+            <div class="skill">JavaScript</div>
+            <div class="skill">Canva</div>
+            <div class="skill">CapCut</div>
+            <div class="skill">UI/UX Design</div>
+        </div>
+    </div>
+</section>
+
+<section class="projects">
+    <div class="container">
+        <h2>Proyek Saya</h2>
+
+        <div class="project-grid">
+
+            <div class="project-card">
+                <h3>Website Portfolio</h3>
+                <p>Membuat website portfolio pribadi menggunakan HTML dan CSS.</p>
+            </div>
+
+            <div class="project-card">
+                <h3>Desain Promosi</h3>
+                <p>Membuat poster dan konten promosi produk makanan serta fashion.</p>
+            </div>
+
+            <div class="project-card">
+                <h3>Konten TikTok</h3>
+                <p>Membuat video promosi kreatif untuk media sosial dan branding.</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<section class="contact">
+    <div class="container">
+        <h2>Kontak</h2>
+        <p>📧 beyy241009@gmail.com</p>
+        <p>📱 +62 896-3830-2885</p>
+        <p>📷 @bbeeyyy10</p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Portfolio Saya | Dibuat dengan HTML & CSS</p>
+</footer>
+
+</body>
+</html>
